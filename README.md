@@ -1,0 +1,2 @@
+# quick_tabs_switch_extension
+A_extension_to_quicky_switch_between_tabs
