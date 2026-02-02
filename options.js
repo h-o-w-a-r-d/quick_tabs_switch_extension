@@ -1,10 +1,10 @@
 // --- 快捷鍵設定部分 ---
 document.getElementById('changeShortcuts').addEventListener('click', () => {
     // 引導用戶前往擴充功能快捷鍵設定頁面
-    alert("要更改快捷鍵，請在 Chrome 擴充功能管理頁面中設置。\n" +
-          "1. 打開 chrome://extensions/ \n" +
-          "2. 點擊左上角的“選單”圖示，然後選擇“鍵盤快捷鍵” \n" +
-          "3. 尋找“Tab Switcher”，然後設置您所需的快捷鍵。");
+    alert("To change the keyboard shortcut, please set it in the Chrome's extensions setting page.\n" +
+          "1. Open chrome://extensions/ \n" +
+          "2. Click the `Keyboard Shortcuts` setting. \n" +
+          "3. Locate `Tab Switcher` and then set the shortcut key you need.");
 
     // 嘗試打開 chrome://extensions/ 界面
     chrome.tabs.create({ url: "chrome://extensions/shortcuts" });
@@ -15,8 +15,8 @@ function restoreShortcuts() {
     // 快捷鍵是透過 commands API 讀取，這裡僅為顯示目的
     // 為了簡單起見，我們繼續顯示預設值
     // 實際快捷鍵由 manifest.json 和使用者在 chrome://extensions/shortcuts 的設定決定
-    document.getElementById('leftShortcutDisplay').innerText = '預設: Ctrl+Left';
-    document.getElementById('rightShortcutDisplay').innerText = '預設: Ctrl+Right';
+    document.getElementById('leftShortcutDisplay').innerText = 'Default: Ctrl+Left';
+    document.getElementById('rightShortcutDisplay').innerText = 'Default: Ctrl+Right';
 }
 
 // --- 音效設定部分 ---
@@ -29,7 +29,7 @@ function saveSoundOption() {
     }, () => {
         // 顯示儲存成功訊息
         const status = document.getElementById('status');
-        status.textContent = '設定已儲存！';
+        status.textContent = 'Settings saved！';
         setTimeout(() => {
             status.textContent = '';
         }, 1500);

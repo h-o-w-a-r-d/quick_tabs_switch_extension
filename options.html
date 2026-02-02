@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tab Switcher 設定頁面</title>
+    <title>Tab Switcher setting</title>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -69,30 +69,30 @@
     </style>
 </head>
 <body>
-    <h1>Tab Switcher 設定</h1>
+    <h1>Tab Switcher setting</h1>
     
-    <h2>快捷鍵設定</h2>
+    <h2>keyboard shortcut setting</h2>
     <div class="setting-group">
-        <p>切換到左側標籤頁的快捷鍵:</p>
-        <p id="leftShortcutDisplay">預設: Ctrl+Left</p>
+        <p>Shortcut key to switch to the left tab:</p>
+        <p id="leftShortcutDisplay">Default: Ctrl+Left</p>
     </div>
     <div class="setting-group">
-        <p>切換到右側標籤頁的快捷鍵:</p>
-        <p id="rightShortcutDisplay">預設: Ctrl+Right</p>
+        <p>Shortcut key to switch to the right tab:</p>
+        <p id="rightShortcutDisplay">Default: Ctrl+Right</p>
     </div>
-    <button id="changeShortcuts">前往設置快捷鍵</button>
-    <p>請注意：快捷鍵設置需在 Chrome 的擴充功能管理頁面中進行。</p>
+    <button id="changeShortcuts">Go to settings shortcut</button>
+    <p>Please note: Keyboard shortcuts must be set in Chrome's extensions setting page.</p>
 
-    <h2>音效設定</h2>
+    <h2>Sound effects settings</h2>
     <div class="setting-group">
-        <label for="soundSelect">選擇切換音效:</label>
+        <label for="soundSelect">Select to switch sound effects:</label>
         <select id="soundSelect">
-            <option value="mute">靜音</option>
-            <option value="sound_1.wav">音效 1</option>
-            <option value="sound_2.wav">音效 2</option>
+            <option value="mute">Mute</option>
+            <option value="sound_1.wav">Sound effects 1</option>
+            <option value="sound_2.wav">Sound effects 2</option>
         </select>
     </div>
-    <button id="saveSound">儲存音效設定</button>
+    <button id="saveSound">Save Settings</button>
     <p id="status"></p>
 
     <script src="options.js"></script>
